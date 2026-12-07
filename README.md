@@ -1,4 +1,4 @@
-# Backups de la base de PHS
+# PHS_REPORTES_BACKUP_DB · Backups de la base de PHS
 
 Copia automática de la base de Supabase de PHS (app de reportes + CRM). Corre todos los días a las 3:17 (hora Argentina) y se puede correr a mano. Cada backup se guarda **60 días** en GitHub (no queda en el código del repo, sino como archivo descargable de cada ejecución).
 
